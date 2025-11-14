@@ -6,17 +6,7 @@ set -e
 # Kullanım: sudo ./weakbox.sh --vuln | --fix
 # =============================================================================
 
-sleep 2
-echo "===================================================================="
-echo " UYARI: BU SCRİPT AŞIRI ZAYIF BİR SİSTEM YARATIR!"
-echo " - /etc/passwd yazılabilir"
-echo " - Her 5 dakikada root shell bırakan cron"
-echo " - SUID + sudoers + web shell upload"
-echo " - Sadece izole VM'de kullanın!"
-echo "===================================================================="
-read -p "Devam etmek için 'I UNDERSTAND AND ACCEPT THE RISK' yazın: " USER_ACK
-[[ "$USER_ACK" == "I UNDERSTAND AND ACCEPT THE RISK" ]] || { echo "İptal edildi."; exit 1; }
-clear
+
 
 
 echo -e "\033[1;31m"
